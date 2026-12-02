@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+
+libs/
+dist/
+
+Directory.Build.props
+
+Resources/coinclipfix.bundle
